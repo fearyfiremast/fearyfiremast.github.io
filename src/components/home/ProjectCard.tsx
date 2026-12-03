@@ -1,8 +1,10 @@
+import { Link } from "react-router"
+
 import type { ProjectInfo } from "../../constants/Project"
 
-const ProjectCard = ({title, description, imgUrl, imgAlt, className}: ProjectInfo) => {
+const ProjectCard = ({title, description, imgUrl, imgAlt, className, slug}: ProjectInfo) => {
   return (
-    <div className={`flex flex-col gap-3 bg-white hover:cursor-pointer hover:ring-2 ring-gray-600 rounded-[5px] overflow-hidden p-4 ${className}`}>
+    <Link to={`/writeups/${slug}`} className={`flex flex-col gap-3 bg-white hover:cursor-pointer hover:ring-2 ring-gray-600 rounded-[5px] overflow-hidden p-4 ${className}`}>
       <div className="w-full overflow-clip h-[50%] object-cover bg-gray-500">
         <img src={imgUrl ?? 'https://placehold.co/400'} alt={imgAlt} />
       </div>
@@ -12,7 +14,7 @@ const ProjectCard = ({title, description, imgUrl, imgAlt, className}: ProjectInf
           {description}
         </p>
       </div>
-    </div>
+    </Link>
   )
 }
 

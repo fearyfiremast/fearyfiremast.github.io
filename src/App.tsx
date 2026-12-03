@@ -14,8 +14,8 @@ function App() {
       <main className="flex grow">
         <Routes>
           <Route path="/" element={<Home/>} />
-          <Route path="/write-ups" element={<WriteUpDirectory/>}/>
-          <Route path="/write-ups/:slug" element={<WriteUpTemplate/>} />
+          <Route path="/writeups" element={<WriteUpDirectory/>}/>
+          <Route path="/writeups/:slug" element={<WriteUpTemplate/>} />
         </Routes>
       </main>
       <Footer/>
