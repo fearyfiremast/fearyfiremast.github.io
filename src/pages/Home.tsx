@@ -1,9 +1,9 @@
-import { Link } from "react-router"
+//import { Link } from "react-router"
 
 import PageTemplate from "../PageTemplate"
-import ProjectCard from "../components/home/ProjectCard"
-import { PROJECTS } from "../constants/Project"
-import HighlightedProject from "../components/home/HighlightedProject"
+//import ProjectCard from "../components/home/ProjectCard"
+//import { PROJECTS } from "../constants/Project"
+//import HighlightedProject from "../components/home/HighlightedProject"
 import ATFHome from "../components/home/ATFHome"
 
 const Home = () => {
@@ -16,7 +16,7 @@ const Home = () => {
 
   return (
     <PageTemplate>
-      <></>
+      <ATFHome />
     </PageTemplate>
   )
 }
