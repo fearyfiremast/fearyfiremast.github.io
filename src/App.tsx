@@ -9,7 +9,7 @@ import WriteUpDirectory from "./pages/WriteUpDirectory"
 function App() {
 
   return (
-    <div className="flex flex-col h-[min(100vh)]">
+    <div className="flex flex-col min-h-screen">
       <NavBar/>
       <main className="flex grow">
         <Routes>
