@@ -1,24 +1,41 @@
+import ATFOption from "./ATFOption"
+
+const ATF_OPTIONS: string[] = [
+  'Websites',
+  'Data Pipelines',
+  'Experiences'
+]
+
 /**
  * 'Above the Fold' component that highlights who I am and what I am about on the homepage
- * @returns 
+ * @returns
  */
 const ATFHome = () => {
 
+  // TODO: Replace with state that cycles on a timer and also controls the image
+  const activeOption: string = ATF_OPTIONS[0]
+
   return (
-    <section className="h-110 py-10 flex group mb-16">
-      <div className=" w-[50%] h-full object-cover  bg-gray-600">
-        <img className="w-full h-full transition duration-300 group-hover:-translate-y-4 group-hover:translate-x-2" src="https://placehold.co/500x320" />
-      </div>
-      <div className="px-4 py-2 flex flex-col group-hover:translate-x-3 transition duration-300">
-        <h1 className="text-6xl mb-5">Inspired to CREATE</h1>
-        <ul className="flex flex-col justify-around list-disc text-4xl pl-15 gap-2 mb-5">
-          <li>Full Stack</li>
-          <li>AI Assisted</li>
-          <li>Deeply Curious</li>
-        </ul>
-        <p className="grow">
-          I am a student in SFU's computer science program working towards my bachelors of science.
-        </p>
+    <section className="flex max-md:flex-col md:h-120 lg:h-150 mb-16 md:mt-8 gap-6 md:gap-[clamp(1rem,7vw_-_2.5rem,5rem)]">
+      {/* Sits below the options on mobile */}
+      <img
+        className="max-md:order-last w-full h-64 md:w-[53%] md:h-full object-cover"
+        src="https://placehold.co/760x685/a3a3a3/white"
+        alt=""
+      />
+      <div className="flex flex-col flex-1">
+        <h1 className="flex grow items-center justify-center text-center max-md:py-12 max-md:text-[clamp(3rem,17vw,3.25rem)] max-md:leading-none md:text-4xl lg:text-5xl xl:text-6xl">
+          <span>Xander is <em><strong className="max-md:block">Creating...</strong></em></span>
+        </h1>
+        <div className="flex flex-col gap-3">
+          {ATF_OPTIONS.map((option) =>
+            <ATFOption
+              key={option}
+              label={option}
+              isActive={option === activeOption}
+            />
+          )}
+        </div>
       </div>
     </section>
   )
