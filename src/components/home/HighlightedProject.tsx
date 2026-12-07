@@ -38,7 +38,7 @@ const HighlightedProject = () => {
             {PLACEHOLDER_PROJECT.title}
           </h3>
           {EXPERIMENTAL &&
-            <Tag label={PLACEHOLDER_PROJECT.tag} className="self-start max-lg:hidden -ml-4" />
+            <Tag label={PLACEHOLDER_PROJECT.tag} className="self-start max-lg:hidden -ml-4 mt-2" />
           }
         </div>
         <p className="font-bold leading-normal tracking-[-0.01em] text-lg md:text-xl lg:text-2xl">
