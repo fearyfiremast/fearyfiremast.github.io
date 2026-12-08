@@ -21,7 +21,7 @@ const HighlightedProject = () => {
   return (
     <article className="flex max-md:flex-col gap-4 md:gap-8 p-6 bg-primary text-white transition-colors duration-200 md:min-h-120 lg:min-h-150">
       {/* Image is absolutely positioned so the text, not the image, sets the card height */}
-      <div className="relative max-md:h-64 md:w-[59%] shrink-0 shadow-[5px_6px_4px_rgba(0,0,0,0.25)]">
+      <div className="relative max-md:h-72 md:w-[59%] shrink-0 shadow-[5px_6px_4px_rgba(0,0,0,0.25)]">
         <img
           className="absolute inset-0 size-full object-cover"
           src="https://placehold.co/854x627/a3a3a3/white"
