@@ -5,6 +5,7 @@ import ProjectCard from "../components/shared/ProjectCard"
 //import { PROJECTS } from "../constants/Project"
 import HighlightedProject from "../components/home/HighlightedProject"
 import ATFHome from "../components/home/ATFHome"
+import About from "../components/home/About"
 
 // TODO: Replace with projects from PROJECTS
 const PLACEHOLDER_CARDS = [
@@ -46,6 +47,7 @@ const Home = () => {
           )}
         </div>
       </section>
+      <About />
     </PageTemplate>
   )
 }
