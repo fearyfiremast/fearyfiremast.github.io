@@ -7,23 +7,49 @@
 }
 
 @theme {
-    /* Colour defaults using CSS variables. Colours must be prefixed with --color-
-    TODO: Remove */
+  /* Colour defaults using CSS variables. Colours must be prefixed with --color-  */
+
+  /* element colour sets */
+  --color-black-light: #595858;
+  --color-black-dark: #3f3f3f;
+
+  --color-pastel-blue-light: #849bee;
+  --color-pastel-blue-dark: #55659c;
+
+  --color-pastel-purple-light: #db9ff7;
+  --color-pastel-purple-dark: #d57ffc;
+
+  --color-pastel-red-light: #ee8484;
+  --color-pastel-red-dark: #e76565;
+
   --color-blue-primary: #58b5b7;
   --color-blue-secondary: #4da2a4;
 
-  --color-primary: #3f3f3f;
-  --color-secondary: #595858;
-
+  /* element colours read by webpage */
+  --color-primary: var(--color-black-dark);
+  --color-secondary: var(--color-black-light);
+  /* text colours read by webpage */
   --color-text-bold-dark: #364153;
   --color-text-normal-dark: #3D3D3D;
+}
 
-  --color-neutral-light: #595858;
-  --color-neutral-dark: #3f3f3f;
-  --color-pastel-blue-light: #849bee;
-  --color-pastel-blue-dark: #55659c;
-  --color-pastel-purple-light: #db9ff7;
-  --color-pastel-purple-dark: #d57ffc;
-  --color-pastel-red-light: #ee8484;
-  --color-pastel-red-dark: #e76565;
+/* CSS Colour themes */
+[data-theme = "black"] {
+  --color-primary: var(--color-black-dark);
+  --color-secondary: var(--color-black-light);
+}
+
+[data-theme = "blue"] {
+  --color-primary: var(--color-pastel-blue-dark);
+  --color-secondary: var(--color-pastel-blue-light);
+}
+
+[data-theme = "purple"] {
+  --color-primary: var(--color-pastel-purple-dark);
+  --color-secondary: var(--color-pastel-purple-light);
+}
+
+[data-theme = "red"] {
+  --color-primary: var(--color-pastel-red-dark);
+  --color-secondary: var(--color-pastel-red-light);
 }
