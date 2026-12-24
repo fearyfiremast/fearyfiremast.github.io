@@ -12,7 +12,7 @@ const PLACEHOLDER_CARDS = [
   { slug: 'test', title: 'Creating an awesome project for people', tag: 'Communication' },
   { slug: 'blueprint-website-v2', title: 'Creating an awesome project for people', tag: 'Tech' },
   { slug: 'cip-cta', title: 'Creating an awesome project for people', tag: 'Tech' },
-]
+];
 
 const Home = () => {
 
