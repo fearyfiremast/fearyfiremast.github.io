@@ -30,7 +30,7 @@ const NAV_ITEMS: NavItem[] = [
  */
 const NavBar = () => {
   return (
-    <nav className="sticky top-0 z-20 bg-primary text-white transition-colors duration-200">
+    <nav className="sticky top-0 z-20 bg-primary text-white transition-colors duration-200 shadow-[5px_6px_4px_rgba(0,0,0,0.25)]">
       <PageTemplate className="flex px-0!">
         {NAV_ITEMS.map((item) =>
           <Link
