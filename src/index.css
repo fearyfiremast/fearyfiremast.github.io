@@ -50,6 +50,6 @@
 }
 
 [data-theme = "red"] {
-  --color-primary: var(--color-pastel-red-light);
-  --color-secondary: var(--color-pastel-red-dark);
+  --color-primary: var(--color-pastel-red-dark);
+  --color-secondary: var(--color-pastel-red-light);
 }

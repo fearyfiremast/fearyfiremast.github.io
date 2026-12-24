@@ -36,7 +36,7 @@ const FOOTER_LINKS: FooterLink[] = [
  */
 const Footer = () => {
   return (
-    <footer className="w-full mt-10 border-t-8 border-white bg-secondary text-white transition-colors duration-200">
+    <footer className="w-full mt-10 bg-secondary text-white transition-colors duration-200">
       <PageTemplate className="flex max-md:flex-col md:justify-between md:min-h-42">
         <h2 className="text-4xl font-bold max-md:pt-6 md:h-26 md:flex md:items-center">
           Links

@@ -35,7 +35,7 @@ const Home = () => {
 
   useEffect(() => {
     const IObserverInit: IntersectionObserverInit = {
-      threshold: 0.2,
+      threshold: 0.7,
     };
 
     const IObserverCB = (entries: IntersectionObserverEntry[]) => {
