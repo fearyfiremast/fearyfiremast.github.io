@@ -6,17 +6,21 @@ const ATF_OPTIONS: string[] = [
   'Experiences'
 ]
 
+type ATFHomeProps = {
+  themeLabel: string;
+};
+
 /**
  * 'Above the Fold' component that highlights who I am and what I am about on the homepage
  * @returns
  */
-const ATFHome = () => {
+const ATFHome = ({themeLabel = ""}: ATFHomeProps) => {
 
   // TODO: Replace with state that cycles on a timer and also controls the image
   const activeOption: string = ATF_OPTIONS[0]
 
   return (
-    <section className="flex max-md:flex-col md:h-120 lg:h-150 mb-16 md:mt-8 gap-6 md:gap-[clamp(1rem,7vw_-_2.5rem,5rem)]">
+    <section className="flex max-md:flex-col md:h-120 lg:h-150 mb-16 md:mt-8 gap-6 md:gap-[clamp(1rem,7vw_-_2.5rem,5rem)]" data-themeLabel={themeLabel}>
       {/* Sits below the options on mobile */}
       <img
         className="max-md:order-last w-full h-64 md:w-[53%] md:h-full object-cover"

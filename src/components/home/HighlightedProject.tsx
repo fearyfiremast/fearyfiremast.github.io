@@ -13,13 +13,17 @@ const PLACEHOLDER_PROJECT = {
  */
 const EXPERIMENTAL = true
 
+type HighlightedProjectProps = {
+  themeLabel: string;
+};
+
 /**
  * Large card that features a single project on the homepage
  * @returns
  */
-const HighlightedProject = () => {
+const HighlightedProject = ({themeLabel = ""}: HighlightedProjectProps) => {
   return (
-    <article className="flex max-md:flex-col gap-4 md:gap-8 p-6 bg-primary text-white transition-colors duration-200 md:min-h-120 lg:min-h-150">
+    <article className="flex max-md:flex-col gap-4 md:gap-8 p-6 bg-primary text-white transition-colors duration-200 md:min-h-120 lg:min-h-150" data-themeLabel={themeLabel}>
       {/* Image is absolutely positioned so the text, not the image, sets the card height */}
       <div className="relative max-md:h-72 md:w-[59%] shrink-0 shadow-[5px_6px_4px_rgba(0,0,0,0.25)]">
         <img

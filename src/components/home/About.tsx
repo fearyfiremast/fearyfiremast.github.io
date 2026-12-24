@@ -7,14 +7,18 @@ const PREVIOUS_ROLES: string[] = [
   'CTA @ CIP Modular',
 ]
 
+type AboutProps = {
+  themeLabel: string;
+}
+
 /**
  * 'About' section of the homepage. A photo overlaps a quote panel, which in turn overlaps
  * a larger panel holding my roles.
  * @returns
  */
-const About = () => {
+const About = ({themeLabel=""}: AboutProps) => {
   return (
-    <section id="about" className="scroll-mt-20 mt-16 lg:mt-24">
+    <section id="about" className="scroll-mt-20 mt-16 lg:mt-24" data-themeLabel={themeLabel}>
       <h2 className="mb-10 text-4xl lg:text-5xl xl:text-[3.5rem] font-bold text-gray-700">
         about
       </h2>

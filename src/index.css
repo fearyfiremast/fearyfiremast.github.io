@@ -40,8 +40,8 @@
 }
 
 [data-theme = "blue"] {
-  --color-primary: var(--color-pastel-blue-dark);
-  --color-secondary: var(--color-pastel-blue-light);
+  --color-primary: var(--color-pastel-blue-light);
+  --color-secondary: var(--color-pastel-blue-dark);
 }
 
 [data-theme = "purple"] {
@@ -50,6 +50,6 @@
 }
 
 [data-theme = "red"] {
-  --color-primary: var(--color-pastel-red-dark);
-  --color-secondary: var(--color-pastel-red-light);
+  --color-primary: var(--color-pastel-red-light);
+  --color-secondary: var(--color-pastel-red-dark);
 }
