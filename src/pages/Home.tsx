@@ -7,6 +7,7 @@ import ProjectCard from "../components/shared/ProjectCard"
 import HighlightedProject from "../components/home/HighlightedProject"
 import ATFHome from "../components/home/ATFHome"
 import About from "../components/home/About"
+import ThemeContainer from "../components/shared/ThemeContainer"
 
 // TODO: Replace with projects from PROJECTS
 const PLACEHOLDER_CARDS = [
@@ -79,8 +80,10 @@ const Home = () => {
         </h2>
         <HighlightedProject themeLabel="bigProject"/>
         {/* 1 column below 520px, 2 columns up to md, then 3. Cards stretch to fill their column */}
-        <div className="grid min-[520px]:grid-cols-2 md:grid-cols-3 gap-6 lg:gap-10 xl:gap-14 mt-12 lg:mt-16" data-themeLabel="smallProject">
-          {PLACEHOLDER_CARDS.map((card) =>
+        <ThemeContainer themeLabel="smallProject">
+        <div className="grid min-[520px]:grid-cols-2 md:grid-cols-3 gap-6 lg:gap-10 xl:gap-14 mt-12 lg:mt-16" >
+          
+            {PLACEHOLDER_CARDS.map((card) =>
             <ProjectCard
               key={card.slug}
               slug={card.slug}
@@ -89,8 +92,9 @@ const Home = () => {
               // Shorter image while the cards are a single column
               className="max-[520px]:[&_img]:aspect-[4/3]"
             />
-          )}
+            )}
         </div>
+        </ThemeContainer>
       </section>
       <About themeLabel="about" />
     </PageTemplate>
